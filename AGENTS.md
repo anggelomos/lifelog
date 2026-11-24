@@ -5,8 +5,8 @@ Lifelog es un sistema self-hosted que ingiere las fotos del celular Android, las
 ## Links
 
 - Idea (Notion): https://app.notion.com/p/42241ab98366813f8bc2f9e8e1be09d8
-- Decisiones (Notion): TODO
-- Design doc (Notion): TODO
+- Decisiones (Notion): https://app.notion.com/p/42241ab983668114a148f87da7e13322
+- Design doc (Notion): https://app.notion.com/p/42241ab98366813ab9e3f72abe4d3322
 - Docs locales: `../lifelog-notes/documentation/IDEA.md` y `../lifelog-notes/documentation/decisions-v1.md`
 - Política de git: `../lifelog-notes/documentation/git-policy.md`
 
