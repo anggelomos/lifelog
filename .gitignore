@@ -1,0 +1,29 @@
+# Secrets: los .env los completa el usuario y nunca se commitean
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Datos locales (fotos, inbox): nunca en el repo
+inbox/
+originals/
+data/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
